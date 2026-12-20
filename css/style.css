@@ -24,11 +24,13 @@ body {
     font-family: 'Orbitron', sans-serif;
     font-size: 70px;
     color: #ff3333;
+    text-wrap: nowrap;
 }
 
 .secondsDisplay {
     font-size: 35px;
     color: #ff3333;
+    font-family: 'Orbitron', sans-serif;
 }
 
 .morning .timeDisplay,
@@ -45,6 +47,7 @@ body {
 .dateDisplay {
     color: #fff;
     font-size: 28px;
+    font-family: 'Inter', sans-serif;
 }
 
 .timer {
@@ -58,6 +61,7 @@ body {
     color: #fff;
     font-size: 18px;
     font-weight: bold;
+    font-family: 'Orbitron', sans-serif;
 }
 
 body.early-morning {
