@@ -2,7 +2,7 @@
 
         @font-face {
             font-family: 'Technology';
-            src: url('./fonts/Technology.ttf') format('truetype');
+            src: url('/fonts/Technology.ttf') format('truetype');
             font-weight: normal;
             font-style: normal;
         }
@@ -31,7 +31,7 @@
         }
 
         .timeDisplay {
-            font-family: 'Technology', sans-serif;
+            font-family: 'Technology', monospace;
             font-size: 70px;
             color: #ff3333;
         }
@@ -44,7 +44,7 @@
         .morning .timeDisplay,
         .morning .secondsDisplay,
         .morning .meridian,
-        .morning .dateDisplay {
+        .morning .dateDisplay, .afternoon .timeDisplay, .afternoon .secondsDisplay, .afternoon .meridian, .afternoon .dateDisplay {
             color: #080b24;
         }
 
