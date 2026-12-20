@@ -1,0 +1,91 @@
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+        @font-face {
+            font-family: 'Technology';
+            src: url('./fonts/Technology.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100dvh;
+            background-color: #333;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .watch-container {
+            min-height: 100dvh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 300px;
+            margin-inline: auto;
+        }
+
+        .timeDisplay {
+            font-family: 'Technology', sans-serif;
+            font-size: 70px;
+            color: #ff3333;
+        }
+
+        .secondsDisplay {
+            font-size: 35px;
+            color: #ff3333;
+        }
+
+        .morning .timeDisplay,
+        .morning .secondsDisplay,
+        .morning .meridian,
+        .morning .dateDisplay {
+            color: #080b24;
+        }
+
+        .dateDisplay {
+            color: #fff;
+            font-size: 28px;
+        }
+
+        .timer {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .meridian {
+            color: #fff;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        body.early-morning {
+            background: linear-gradient(#f7b7a3, #6d83aa);
+        }
+
+        body.morning {
+            background: linear-gradient(#87ceeb, #fef3bd);
+        }
+
+        body.afternoon {
+            background: linear-gradient(#55b8ed, #f9d477);
+        }
+
+        body.evening {
+            background: linear-gradient(#ff9966, #663399);
+        }
+
+        body.night {
+            background: linear-gradient(#243b55, #141e30);
+        }
+
+        body.midnight {
+            background: linear-gradient(#080b24, #000000);
+        }
