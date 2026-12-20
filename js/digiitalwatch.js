@@ -15,7 +15,7 @@ function showTimer() {
     minutes = String(minutes).padStart(2, "0");
     seconds = String(seconds).padStart(2, "0");
 
-  let text = hours +" "+ ":"+ " " + minutes ;
+  let text = hours +" "+ ":"+ minutes ;
 
   timeText.textContent = text;
   secondsText.textContent = seconds;
