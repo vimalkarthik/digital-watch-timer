@@ -3,8 +3,8 @@ const CACHE_NAME = "digital-watch-v3";
 const FILES_TO_CACHE = [
     "./",
     "./index.html",
-    "./style.css",
-    "./digiitalwatch.js",
+    "./css/style.css",
+    "./js/digiitalwatch.js",
     "./manifest.json",
     "./fonts/Technology.ttf",
     "./icons/icon-192.png",
