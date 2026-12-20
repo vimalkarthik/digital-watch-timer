@@ -6,7 +6,6 @@ const FILES_TO_CACHE = [
     "./css/style.css",
     "./js/digiitalwatch.js",
     "./manifest.json",
-    "./fonts/Technology.ttf",
     "./icons/icon-192.png",
     "./icons/icon-512.png"
 ];
